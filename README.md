@@ -7,6 +7,20 @@ This project turns hospital visitor records into clear operational insights cove
 **Portfolio:** [sovakushwaha.github.io](https://sovakushwaha.github.io/)  
 **Contact:** mahatosova618@gmail.com
 
+## Dashboard preview
+
+<p align="center">
+  <img src="dashboard/overview.jpg" alt="Healthcare visitor analytics dashboard overview" width="900" />
+</p>
+
+<p align="center"><em>Overview page: visit trends, timing mix, and operational KPIs</em></p>
+
+<p align="center">
+  <img src="dashboard/insights.jpg" alt="Healthcare visitor analytics dashboard insights view" width="900" />
+</p>
+
+<p align="center"><em>Insights page: wait times, demographics, referrals, and satisfaction</em></p>
+
 ## What’s included
 
 | Path | Description |
@@ -15,6 +29,7 @@ This project turns hospital visitor records into clear operational insights cove
 | `report/healthcare_visitor_analytics.pbix` | Interactive Power BI report |
 | `dashboard/overview.jpg` | Dashboard overview screenshot |
 | `dashboard/insights.jpg` | Additional dashboard view |
+| `docs/analysis-notes.md` | Business questions and recommendations |
 
 ## Skills demonstrated
 
@@ -54,12 +69,6 @@ Date, visitor ID, gender, age, race, moment (AM/PM), weekday/weekend flag, admin
 - General Practice and Orthopedics make up about **30.75%** of referred traffic; non-referred visitors are about **58.67%**.
 - Registered patients and non-registered visitors are almost evenly split (~50/50).
 
-## Dashboard views
-
-![Dashboard overview](dashboard/overview.jpg)
-
-![Dashboard insights](dashboard/insights.jpg)
-
 ## How to open
 
 1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
@@ -76,6 +85,8 @@ healthcare-visitor-analytics-powerbi/
 ├── dashboard/
 │   ├── overview.jpg
 │   └── insights.jpg
+├── docs/
+│   └── analysis-notes.md
 ├── report/
 │   └── healthcare_visitor_analytics.pbix
 ├── LICENSE
